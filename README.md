@@ -34,7 +34,7 @@ The website includes a navigation bar, attractive home section, gym information,
 ## 📂 Project Structure
 
 ```text
-NMR-Gym-Website/
+NMR-Gym/
 │
 ├── index.html
 │
@@ -105,7 +105,7 @@ No additional software or installation is required.
 
 ## 🎯 Purpose of the Project
 
-This project was created as a **student web development project** to practice:
+This project was created as a **student web development project** in class 11 to practice:
 
 * HTML structure
 * CSS styling
@@ -113,7 +113,6 @@ This project was created as a **student web development project** to practice:
 * Responsive web design
 * Forms
 * JavaScript DOM manipulation
-* Organizing website files and assets
 * Git and GitHub
 
 ## 👨‍💻 Developer
