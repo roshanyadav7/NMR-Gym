@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CSS/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>NMR Gym</title>
+  <script src="JS/script.js"></script>
+</head>
+<body>
+  <div>
+    <div class="top black">
+      <div class="header">
+        <a href="index.html" class="header-item header-padding"><img src="Images/Logo.jpg" alt="NMR Gym Logo"></a>
+        <a href="#home" class="header-item header-color header-padding">HOME</a>
+        <a href="#about" class="header-item header-color header-padding">ABOUT</a>
+        <a href="#service" class="header-item header-color header-padding">SERVICE</a>
+        <a href="#overview" class="header-item header-color header-padding">OVERVIEW</a>
+        <a href="#contact" class="header-item header-color header-padding">CONTACT</a>
+      </div>
+    </div>
+  </div>
+  <section id="home">
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Move Your Body,<br>Shape Your Future</h1>      
+      </div>  
+    </div>
+  </section>
+  <main>
+    <div class="about" id="about">
+      <div>
+        <h2 class="title"> Get to Know US</h2>
+        <div class="about-main">
+          <div></div>
+          <div class="about-text">
+            <h3>NMR GYM<br>Best Gym in the Country</h3>
+            <p>If the customer is very smart, he or she will be able to achieve the desired result. In time, softness and the like may be the flight of pains, but this pleasure of every blessed one is often great.</p>
+            <div style="margin-top:40px">
+              <span class="social" >
+                <p >Follow Us on Social media</p>
+                <div class="margin">
+                  <a href="https://www.facebook.com/profile.php?id=100084826449505" target="_blank">
+                    <img src="Images/Icons/Facebook.png" width="30" height="30" alt="Facebook">
+                  </a>&nbsp;
+                  <a href="https://www.instagram.com/roshan_yaddv?igsi=cmkyYTRteXRrNDlj" target="_blank">
+                    <img src="Images/Icons/Instagram.png" width="30" height="30" alt="Instagram">
+                  </a>&nbsp;
+                  <a href="https://api.whatsapp.com/send?phone=9817818303"target="_blank">
+                    <img src="Images/Icons/whatsapp.jpg" width="30" height="30" alt="WhatsApp">
+                  </a>
+                </div>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="service" id="service">
+      <h2 class="title">Service</h2>
+      <div class="card">
+        <div class="card-list">
+          <div class="card-image">
+            <img src="Images/Weight Lifting.webp" alt="Weight lifting">
+          </div>
+          <div class="card-text"> 
+            <h4>Weight Lifting</h4>
+            <p>Rs.3000/Month</p>
+            <a href="#join" class="btn red margin round-button join-button">
+              Join
+            </a>
+          </div>
+        </div>
+        <div class="card-list">
+          <div class="card-image">
+            <img src="Images/Body Building.jpg" alt="Body Building">
+          </div>
+          <div class="card-text"> 
+            <h4>Bodybuilding</h4>
+            <p>Rs.2500/Month</p>
+            <a href="#join" class="btn red margin round-button join-button">
+              Join
+            </a>
+          </div>
+        </div>
+        <div class="card-list">
+          <div class="card-image">
+            <img src="Images/Functional Fitness.jpg" alt="Functional Fitness">
+          </div>
+          <div class="card-text"> 
+            <h4>Functional Fitness</h4>
+            <p>Rs.2000/Month</p>
+            <a href="#join" class="btn red margin round-button join-button">
+              Join
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="overview" id="overview">
+      <h2 class="title">What They Say About Us</h2>
+      <div class="overview-main">
+        <div class="overview-image">
+          <img src="Images/Overview-1.webp" alt="Gym customer">
+        </div>
+        <div class="overview-text">
+          <h3>Rahul Kapar</h3>
+            <p style="font-style: italic;">
+              "NMR Gym has a great atmosphere and supportive trainers. The equipment is well maintained, and I have noticed a big improvement in my strength and fitness since joining."
+            </p>
+        </div>
+      </div>
+      <div class="overview-main">
+        <div class="overview-image">
+          <img src="Images/Overview-2.jpg" alt="Gym customer">
+        </div>
+        <div class="overview-text">
+          <h3>Kavya Yadav</h3>
+          <p style="font-style: italic;">
+            "I really enjoy working out at NMR Gym. The trainers are friendly and helpful, and the environment is motivating. It is a great place for anyone who wants to stay fit and healthy."
+          </p>
+        </div>
+      </div>
+      <div class="overview-main">
+        <div class="overview-image">
+          <img src="Images/Overview-3.jpg" alt="Gym customer">
+        </div>
+        <div class="overview-text">
+          <h3>Aaditya Tiwary</h3>
+          <p style="font-style: italic;">
+            "I have had a great experience at NMR Gym. The workouts are challenging but enjoyable, and the trainers always encourage me to improve. I would definitely recommend this gym to others."
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="contact" id="join">
+      <h2 class="title">Join Us</h2>
+      <div class="contact-main">
+        <div class="contact-form">
+          <form class="form-padding" onsubmit="showPopup(event)">
+            <div class="name"> 
+              <input  class="input name-list" type="text" placeholder="First Name*"required>
+              <input  class="input name-list" type="text" placeholder="Last Name*"required>
+            </div>
+            <input id="email" class="input" type="email" placeholder="Email*" required>
+            <textarea  id="message" class="input" minlength="50"  placeholder="Your Message*" required></textarea>
+            <button class="btn red round-button" name="Send">Send</button>
+          </form>
+        </div>
+        <div class="contact-image">
+          <img src="Images/Join.png" alt="Join NMR Gym">
+        </div>
+      </div>
+      <div id="popup" class="popup">
+        <div class="popup-content">
+          <h2>Thank You!</h2>
+            <p>Your request has been submitted successfully.</p>
+            <button onclick="closePopup()">OK</button>
+        </div>
+      </div>
+    </div>
+    <div class="contact-address" id="contact">
+      <h2 class="title">GET IN TOUCH</h2>
+      <div class="contact-address-list">
+        <div class="contact-list">
+          <h4>Location</h4>
+          <p>Dillibazar, Kathmandu</p>
+          <p>Bhanu Chowk-02, Janakpur</p>
+          <p>Kaski, Pokhara</p>
+        </div>
+        <div class="contact-list">
+          <h4>Opening Hour</h4>
+          <p>Sunday - Friday: 8:00am - 9:30pm</p>
+          <p>Saturday: 8:00am- 5:00pm</p>
+        </div>
+        <div class="contact-list">
+          <h4>Say Hello</h4>
+          <p>
+            <i class="fa fa-phone" style="margin-right: 8px;font-size: 20px;"></i>
+            <a href="tel:9817818303">9817818303</a>
+          </p>
+          <p>
+            <i class="fa fa-phone" style="margin-right: 8px;font-size: 20px;"></i>
+            <a href="tel:041-590784">041-590784</a>
+          </p>
+          <p>
+            <i class="fa fa-envelope" style="margin-right: 5px;font-size: 20px;"></i>
+            <a href="mailto:roshanyadav40087@gmail.com">roshanyadav40087@gmail.com</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div id="footer">
+        © Developed By Roshan Kumar Yadav.All Rights Reserved.
+    </div>      
+  </main>        
+</body>
+</html>
